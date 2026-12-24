@@ -1,0 +1,15 @@
+# Build results
+bin/
+obj/
+
+# Local release artifacts
+release/
+
+# IDE files
+.vs/
+*.user
+*.suo
+
+# Local convenience files
+HideIcons.lnk
+settings.html
